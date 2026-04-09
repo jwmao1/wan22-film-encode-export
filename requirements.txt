@@ -1,0 +1,9 @@
+numpy
+torch
+huggingface_hub
+decord
+transformers
+ftfy
+regex
+einops
+sentencepiece
